@@ -5,7 +5,7 @@ Busy Bee is a new Metropolitan Museum of Art staff member.
 * They are registering July 7, 2018. 
 * Expiration. Their account will expire in two weeks. (A short expiration is desirable because library staff will want to update the account if/when the staff member visits the library.)
 
-The following elements are stored as patron codes. Patron codes would come from lookup tables. The lookup tables are listed at the end of this document.
+The following elements are stored as patron codes. Patron codes would come from lookup tables. The lookup tables are listed on the 'mapping' pages of this Wiki.
 
 | Field         | Usage             | Value | Comment                    |
 | ------------- | ------------------| -----:|:-------------------------- |
