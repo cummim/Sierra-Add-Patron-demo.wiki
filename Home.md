@@ -1,1 +1,1 @@
-Welcome to the Sierra-Add-Patron-demo wiki!
+This Wiki provides specifications for submitting new staff information (from WorkDay / Active Directory) to Sierra.  
