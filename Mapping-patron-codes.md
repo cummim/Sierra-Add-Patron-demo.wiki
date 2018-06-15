@@ -3,14 +3,14 @@ These tables specify how the patron codes should be mapped from WorkDay or Activ
 **pcode1** Institution
 
 
-|Sierra Institution ID	|Usage |
+|Sierra Institution Code	|Usage |
 | ------------:| ----------|
 |"h"	|Metropolitan Museum of Art |
 |"t"	|Other |
 
 **pcode2** Role
 
-|Sierra Institution ID	|Usage |
+|Sierra Role Code	|Usage |
 | ------------:| ----------|
 |"v"	|MMA Volunteer|
 |"z"	|MMA Staff|
@@ -20,7 +20,7 @@ These tables specify how the patron codes should be mapped from WorkDay or Activ
 **pcode3** Department
 
 
-|Sierra Institution ID	|Usage |
+|Sierra Department ID	|Usage |
 | ------------:| ----------|
 |8	|AAOA|
 |4	|American Wing|
